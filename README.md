@@ -7,7 +7,7 @@ I am an undergraduate student pursuing a **BS in Engineering Science (Photonics 
 ## Education
 - **BS Engineering Science (Photonics & Microelectronics)**
 - Ghulam Ishaq Khan Institute of Engineering Sciences and Technology (GIKI)
-- September 2023 – September 2027
+- September 2023 – June 2027
 
 ## Areas of Interest
 - Photonics & Optical Systems
@@ -18,9 +18,8 @@ I am an undergraduate student pursuing a **BS in Engineering Science (Photonics 
 - Artificial Intelligence & Computer Vision
 
 ## Projects
-This GitHub profile contains a collection of selected undergraduate academic projects, including **semester projects and Complex Engineering Problems (CEPs)** completed throughout my degree.
+This GitHub profile contains my few undergraduate academic projects, including Complex Engineering Problems (CEPs).
 
-These projects represent my practical learning, technical exploration, and application of engineering concepts to solve real-world problems.
 
 ---
 
